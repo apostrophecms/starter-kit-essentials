@@ -193,6 +193,11 @@ All project translation strings use the `project:` namespace.
 - Translation files: `modules/@apostrophecms/i18n/i18n/project/<locale>.json`
 - Register namespace: `modules/@apostrophecms/i18n/index.js` → `i18n: { project: { browser: true } }`
 
+## Skills
+
+- Before writing or reviewing AI guidance (`guidance`, `aiWhen`, `aiHow`), read `.agents/skills/apostrophe-ai-guidance/SKILL.md`.
+- Before branding the site, or changing Global Styles or widget styles, read `.agents/skills/apostrophe-branding/SKILL.md`.
+
 ## Team Conventions
 
 <!-- Add your team's own conventions below. Keep entries as facts, file paths and rules. -->
