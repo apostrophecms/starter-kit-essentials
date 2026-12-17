@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "autoprefixer": "^10.4.20",
-    "eslint-config-apostrophe": "^6.0.1",
+    "eslint-config-apostrophe": "^7.0.0",
     "nodemon": "^3.0.1"
   },
   "allowScripts": {
